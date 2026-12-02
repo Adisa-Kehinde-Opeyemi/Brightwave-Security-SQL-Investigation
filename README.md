@@ -1,3 +1,5 @@
+<img width="589" height="358" alt="profile 2 (1)" src="https://github.com/user-attachments/assets/4ed73cb6-ec12-4e4f-a99c-7b80283778cf" />
+<img width="589" height="358" alt="PBI3 (1)" src="https://github.com/user-attachments/assets/4f1b3ad0-a6f5-4d77-9d27-efa488321814" />
 # Brightwave-Security-SQL-Investigation
 Brightwave Logistics SQL Portfolio Project
 Project Title: Insider Risk, Data Access & Phishing Response Investigation
