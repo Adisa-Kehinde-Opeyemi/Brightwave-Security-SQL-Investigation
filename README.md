@@ -1,4 +1,4 @@
-<img width="589" height="358" alt="profile 2 (1)" src="https://github.com/user-attachments/assets/4ed73cb6-ec12-4e4f-a99c-7b80283778cf" />
+
 
 # Brightwave-Security-SQL-Investigation<img width="602" height="362" alt="profile 2" src="https://github.com/user-attachments/assets/3029e878-4ee7-400f-af3d-618b16af0f5f" />
 
