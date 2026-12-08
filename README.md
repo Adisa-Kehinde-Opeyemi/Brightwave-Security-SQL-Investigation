@@ -37,6 +37,6 @@ The figures below are illustrative, not actual database results.
 - Encourage prompt reporting of suspicious emails.
 - Improve incident response and SLA monitoring.
 - Strengthen remote access and after-hours monitoring.
-- 
+  
 5. Conclusion
 The investigation highlights potential weaknesses in employee access management, data security, phishing awareness, and incident response. Implementing stronger access controls, employee training, continuous monitoring, and timely incident resolution will help Brightwave Logistics reduce security risks and protect sensitive information.
